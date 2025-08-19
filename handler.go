@@ -55,7 +55,7 @@ func (h *TelegramHandler) InitRoutes() *gin.Engine {
 // }
 
 func (h *TelegramHandler) socketStartupHandler(c *gin.Context) {
-	if err := h.services.BroadcastSocketStartup(); err != nil {
+	if err := h.services.BroadcastMessage("socket restart happened"); err != nil {
 		return
 	}
 }

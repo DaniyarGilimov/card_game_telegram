@@ -14,6 +14,8 @@ github.com/daniyargilimov/card_game_model v0.1.1-0.20250819070241-08c9358f1d71 h
 github.com/daniyargilimov/card_game_model v0.1.1-0.20250819070241-08c9358f1d71/go.mod h1:HIBdAM7a/iHvbTKLp+8LwIW8RzA1U3dWSlyvFvsPvvI=
 github.com/daniyargilimov/card_game_model v0.1.1-0.20250819085532-bb238c84c550 h1:V6J69KgSmcHzZu+KmxzTMJWpFcdUHsaOOzTRcYlauWA=
 github.com/daniyargilimov/card_game_model v0.1.1-0.20250819085532-bb238c84c550/go.mod h1:HIBdAM7a/iHvbTKLp+8LwIW8RzA1U3dWSlyvFvsPvvI=
+github.com/daniyargilimov/card_game_model v0.1.1-0.20250819093537-1d22f19b50af h1:Ff7cy9vrIricGmnDANhV+UGqeqGWX7084fiyeoXhWQE=
+github.com/daniyargilimov/card_game_model v0.1.1-0.20250819093537-1d22f19b50af/go.mod h1:HIBdAM7a/iHvbTKLp+8LwIW8RzA1U3dWSlyvFvsPvvI=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/gabriel-vasile/mimetype v1.4.3 h1:in2uUcidCuFcDKtdcBxlR0rJ1+fsokWf+uqxgUFjbI0=
